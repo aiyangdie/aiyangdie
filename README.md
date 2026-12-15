@@ -1,273 +1,181 @@
-<p align="center"><img src="assets/banner.jpg" alt="艾阳 · aiyangdie" width="100%"></p>
+![艾阳 aiyangdie · 支付商户合规、微信生态、AI 应用与全栈开发](assets/banner.jpg)
 
-<h1 align="center">艾阳 · aiyangdie</h1>
+你好，我是**艾阳**。我专注于**商户合规、微信支付和小程序开发**。
 
-<p align="center">
-<b>商户合规</b> ｜ 支付与微信生态 ｜ 全栈开发 ｜ Windows 工具 ｜ AI 应用
-</p>
+一笔订单可能散落在聊天记录、支付流水和售后工单里。我做的工具帮商户把这些记录对起来，弄清申诉还缺哪些凭证、付款有没有成功、退款该退到哪里。
 
-<p align="center">
-<a href="#主线商户合规">商户合规</a> ·
-<a href="#发展历程">发展历程</a> ·
-<a href="#代表项目">代表项目</a> ·
-<a href="#全部公开项目">全部公开项目</a> ·
-<a href="#在线体验">在线体验</a> ·
-<a href="mailto:aike1015@qq.com">邮箱</a>
-</p>
-
-<p align="center">
-<sub>84 个仓库（52 公开 / 25 私有在维护 / 7 已归档）· 18 个在线站点 · 74 ★ · 自 2025 年 4 月起</sub>
-</p>
-
----
-
-## 主线 · 商户合规
-
-我做的是**商户侧的合规与技术落地**：商家在平台上遇到处罚、申诉、资质、收款问题时，把散乱的材料整理成能提交的东西，把流程做成能复用的系统。
-
-| 能力 | 具体做什么 | 对应实现 |
-|---|---|---|
-| **申诉材料梳理** | 按平台要求拆解违规类型，把对话记录、订单凭证、整改说明归成结构化材料与说明文 | [merchant-appeal](https://github.com/aiyangdie/merchant-appeal)（公开源码）· [appeal.aikex.ink](https://appeal.aikex.ink)（在线试用）· 私有工单台 |
-| **平台规则对照** | 把微信、支付机构、电商平台的规则条款整理成可检索的知识库，遇到具体问题能定位到条款 | 私有合规知识库 |
-| **问题排查** | 针对交易、投诉、扣款等具体异常做链路排查，定位是资质、通道还是操作环节的问题 | 私有投诉排查工具 |
-| **资质与支付接入** | 商户资质材料整理、号码认证、收单通道对接与联调 | [sms-verify-kit](https://github.com/aiyangdie/sms-verify-kit)、[ds_shop](https://github.com/aiyangdie/ds_shop)、[independent-mall](https://github.com/aiyangdie/independent-mall) |
-| **流程系统化** | 把一次次的材料整理做成可复用的后台：工单流转、模板生成、规则沉淀 | [merchant-appeal](https://github.com/aiyangdie/merchant-appeal) 的对话收集与规则库 |
-
-**边界说明**：我提供的是材料整理、规则梳理与技术实现，材料由商户自行提交，处理结果由平台判定，不对申诉结果作承诺。
-
----
-
-## 发展历程
-
-按仓库真实创建时间归纳，不是事后编的年表：
-
-| 时间 | 阶段 | 做了什么 |
-|---|---|---|
-| **2025.04** | 起步 | 建号第一周上线微信小程序打地鼠、书签死链检测、贪吃蛇、图片压缩；同期起了一批私有项目打底 |
-| **2025.05–06** | 前端工具铺开 | 小程序导航页、手机比价、太空战机、星座展示、心情驿站、装机工具、二维码、DropIt 规则集 |
-| **2025.08–09** | 转头啃底层 | Fork minimind 系列，从预训练、SFT、LoRA 读到 MoE 与 RoPE，自己写 12 篇源码精读笔记；同期做端到端文件传输 |
-| **2025.12** | AI 应用落地 | 多语言合同生成器，6 类模板 × 11 种语言，接 Gemini 走完整闭环 |
-| **2026.01–02** | 转向商户侧 | 先把规范驱动开发流程引进来；**2 月 11 日 merchant-appeal 上线**，商户申诉正式成为主线 |
-| **2026.03–04** | 合规体系铺开 | 私有线密集建设：工单工作台、投诉排查工具、商户知识库、申诉系统多个版本并行迭代 |
-| **2026.05–07** | 工具与运维期 | SysPulse 硬件监控、微信多开、网页版 CF、荒野生存、Cursor 修复、短信验证套件、局域网互传、Flutter 工具箱 |
-| **2026.09–11** | 系统级项目 | 体素沙盒联机版、霓虹卡丁车、紫微排盘引擎、云栈商城、独立商城、仿抖音 App、ESP32 小智板工具包 |
-
-一条看得出来的线：**先做小工具练手 → 补底层原理 → 回到自己真正面对的商户问题 → 越做越重。**
-
----
-
-## 怎么合作
-
-| 环节 | 内容 |
-|---|---|
-| **确认范围** | 明确功能、对接条件、验收标准；能做的说能做，做不了的直说 |
-| **开发与验证** | 按约定开发，接口联调与测试，过程留待确认清单 |
-| **部署与交接** | 交付部署说明、验收清单与维护记录，代码可交接 |
-
-合作方向：商户合规材料与系统、小程序与公众号、Web 系统与后台、支付与接口对接、桌面工具与内部效率工具。
-
----
+[试用申诉助手](https://appeal.aikex.ink) · [代表项目](#代表项目) · [全部公开项目](#全部公开项目) · [怎么合作](#怎么合作)
 
 ## 代表项目
 
-<table>
-<tr>
-<td width="33%" align="center">
-<a href="https://github.com/aiyangdie/merchant-appeal"><img src="https://raw.githubusercontent.com/aiyangdie/merchant-appeal/main/assets/covers/01-merchant-appeal.jpg" width="100%"></a>
-<br><b>商户申诉平台</b><br><sub>对话收集信息，生成申诉文案与材料清单</sub>
-</td>
-<td width="33%" align="center">
-<a href="https://github.com/aiyangdie/lan-share"><img src="https://raw.githubusercontent.com/aiyangdie/lan-share/main/assets/covers/17-lan-share.jpg" width="100%"></a>
-<br><b>LanShare 局域网互传</b><br><sub>手机电脑双向传，数据不出本地网络</sub>
-</td>
-<td width="33%" align="center">
-<a href="https://github.com/aiyangdie/mc-aikex-ink"><img src="https://raw.githubusercontent.com/aiyangdie/mc-aikex-ink/main/assets/covers/10-mc-aikex-ink.jpg" width="100%"></a>
-<br><b>像素方块世界</b><br><sub>Three.js 体素沙盒，支持联机与末地</sub>
-</td>
-</tr>
-<tr>
-<td align="center">
-<a href="https://github.com/aiyangdie/ds_shop"><img src="https://raw.githubusercontent.com/aiyangdie/ds_shop/main/assets/covers/03-ds_shop.jpg" width="100%"></a>
-<br><b>云栈商城</b><br><sub>自助下单、卡密发货、分站与会员</sub>
-</td>
-<td align="center">
-<a href="https://github.com/aiyangdie/ziwei-chat"><img src="https://raw.githubusercontent.com/aiyangdie/ziwei-chat/main/assets/covers/23-ziwei-chat.jpg" width="100%"></a>
-<br><b>紫微斗数排盘</b><br><sub>真太阳时校正、夏令时、十二神煞</sub>
-</td>
-<td align="center">
-<a href="https://github.com/aiyangdie/cursor-boost"><img src="https://raw.githubusercontent.com/aiyangdie/cursor-boost/main/assets/covers/27-cursor-boost.jpg" width="100%"></a>
-<br><b>Cursor 故障修复</b><br><sub>编辑器挂了也能独立运行，一键修</sub>
-</td>
-</tr>
-<tr>
-<td align="center">
-<a href="https://github.com/aiyangdie/WexOpen"><img src="https://raw.githubusercontent.com/aiyangdie/WexOpen/main/assets/covers/05-WexOpen.jpg" width="100%"></a>
-<br><b>微信多开助手</b><br><sub>免 Python 单文件，CI 自动发布</sub>
-</td>
-<td align="center">
-<a href="https://github.com/aiyangdie/douyin-app"><img src="https://raw.githubusercontent.com/aiyangdie/douyin-app/main/assets/covers/16-douyin-app.jpg" width="100%"></a>
-<br><b>仿抖音短视频</b><br><sub>Expo + RN，离线可用，零网络依赖</sub>
-</td>
-<td align="center">
-<a href="https://github.com/aiyangdie/sms-verify-kit"><img src="https://raw.githubusercontent.com/aiyangdie/sms-verify-kit/main/assets/covers/04-sms-verify-kit.jpg" width="100%"></a>
-<br><b>短信验证码套件</b><br><sub>阿里云号码认证，PHP SDK + 网关</sub>
-</td>
-</tr>
-</table>
+### [商户申诉助手](https://github.com/aiyangdie/merchant-appeal) · 收到平台通知，先核对材料
 
----
+商户用自己的话描述遇到的问题。助手结合 AI 和规则，从对话中提取行业、违规类型和交易信息，逐项列出已有凭证与待补材料，再生成申诉说明草稿。
+
+[在线试用](https://appeal.aikex.ink) · [查看材料清单的生成逻辑](https://github.com/aiyangdie/merchant-appeal/blob/main/server/knowledgeBase.js)
+
+> 我提供材料整理、规则梳理和技术支持。申诉由商户核实后自行提交，审核结果由平台决定。
+
+### [独立商城](https://github.com/aiyangdie/independent-mall) · 防止重复下单，核对微信支付结果
+
+顾客重复提交同一笔订单时，系统会识别已有订单。支付通知迟迟没到时，系统可以主动向微信查单，核对实付金额与订单金额。社区版默认使用模拟支付，接入微信扫码支付需配置商户参数。
+
+[下单逻辑](https://github.com/aiyangdie/independent-mall/blob/main/src/Checkout/Checkout.php) · [微信支付实现](https://github.com/aiyangdie/independent-mall/blob/main/src/Payment/WechatPaymentGateway.php)
+
+### [储物柜会员服务](https://github.com/aiyangdie/locker-service-portal) · 一次退款，可能对应多笔收款
+
+会员通过 H5 或微信小程序申请退款。审核通过后，后台按原收款记录逐笔退款。申请被驳回时，系统恢复会员余额和每笔收款的可退额度。测试用例覆盖重复通知、退款重试和跨商户拆分。
+
+[退款处理](https://github.com/aiyangdie/locker-service-portal/blob/main/backend/src/main/java/cn/locker/WechatRefunds.java) · [支付与退款测试](https://github.com/aiyangdie/locker-service-portal/blob/main/backend/src/test/java/cn/locker/PaymentFlowTest.java)
+
+### 其他代表作
+
+| 项目 | 用途 |
+| --- | --- |
+| [短信验证工具包](https://github.com/aiyangdie/sms-verify-kit) | 给登录、注册和手机号绑定接入阿里云号码认证，提供 PHP、Node.js、Python、Go 客户端和 HTTP 网关。 |
+| [LanShare](https://github.com/aiyangdie/lan-share) | 手机和电脑连上同一局域网就能互传文件。提供网页、Windows 和 Android 版本。[项目主页](https://aiyangdie.github.io/lan-share/) |
+| [像素方块世界](https://github.com/aiyangdie/mc-aikex-ink) | 用 Three.js 渲染体素世界，通过 WebSocket 同步房间、玩家和方块变化。[进入游戏](https://mc.aikex.ink) |
+
+## 怎么合作
+
+如果你需要开发商户工单系统、接入微信支付，或搭建小程序和管理后台，欢迎联系我。合作时先确认业务流程、接口条件和验收标准，再联调、部署，交接代码与维护说明。
+
+**邮箱**　[aike1015@qq.com](mailto:aike1015@qq.com)
+
+来信可以先写清楚业务场景、现在卡在哪一步、希望系统做什么。涉及订单或客户信息时，请先脱敏。
 
 ## 全部公开项目
 
-### 支付 · 商户 · 微信生态
+按用途展开查看源码和演示。Fork 与筹备中的项目单独列出。[在 GitHub 浏览全部仓库](https://github.com/aiyangdie?tab=repositories)
 
-| 项目 | 说明 | 技术 | 在线 |
-|---|---|---|---|
-| [merchant-appeal](https://github.com/aiyangdie/merchant-appeal) | 商户申诉与投诉管理平台，含规则库进化与 AI 中枢 | React · Node · MySQL | — |
-| [sms-verify-kit](https://github.com/aiyangdie/sms-verify-kit) | 阿里云号码认证短信验证码套件，CLI + SDK + HTTP 网关 | PHP | — |
-| [ds_shop](https://github.com/aiyangdie/ds_shop) | 云栈商城：自助下单、卡密发货、分站、会员 | PHP · MySQL | — |
-| [independent-mall](https://github.com/aiyangdie/independent-mall) | 通用商城社区版，console 命令体系，默认本地支付通道 | PHP 8.2+ | — |
-| [WexOpen](https://github.com/aiyangdie/WexOpen) | Windows 微信多开，免 Python 运行，含安装版与便携版 | Python · PyInstaller | — |
-| [wechat-dual-open](https://github.com/aiyangdie/wechat-dual-open) | 微信双开启动器，纯 Win32 C 实现，单文件约 155KB | C | — |
-| [wechat-whack-a-mole](https://github.com/aiyangdie/wechat-whack-a-mole) | 微信小程序打地鼠，3×3 洞、难度曲线、本地最高分 | 小程序原生 | [玩一局](https://mole.aikex.ink) |
-| [KnowledgeLinkerX](https://github.com/aiyangdie/KnowledgeLinkerX) | 小程序与公众号导航聚合页，扫码直达 | HTML · CSS | [打开](https://knowledge.aikex.ink) |
+<details>
+<summary><strong>商户服务、支付与电商</strong></summary>
 
-### AI 与大模型应用
+| 项目 | 用途与入口 | 技术 |
+| --- | --- | --- |
+| [merchant-appeal](https://github.com/aiyangdie/merchant-appeal) | 从商户对话提取申诉信息，生成材料清单和说明草稿。[试用助手](https://appeal.aikex.ink) | React · Node.js |
+| [independent-mall](https://github.com/aiyangdie/independent-mall) | 商品、购物车、订单、微信扫码支付与售后退款。 | PHP 8.2+ |
+| [locker-service-portal](https://github.com/aiyangdie/locker-service-portal) | 储物柜会员中心、订单查询、原路退款和客服工单。 | Spring Boot · MySQL · 微信小程序 |
+| [sms-verify-kit](https://github.com/aiyangdie/sms-verify-kit) | 短信验证码发送与核验，提供多语言 SDK、命令行和网关。 | PHP · Node.js · Python · Go |
+| [PhonePriceVista](https://github.com/aiyangdie/PhonePriceVista) | 把批发报价单做成按品牌、机型和规格筛选的比价页。[比价页](https://phone.aikex.ink) · [Pages](https://aiyangdie.github.io/PhonePriceVista/) | React · TypeScript |
 
-| 项目 | 说明 | 技术 | 在线 |
-|---|---|---|---|
-| [-ContractAI](https://github.com/aiyangdie/-ContractAI) | 多语言合同生成器，6 类模板 × 11 种语言 | React 19 · TS · Gemini | — |
-| [CodeCraft-AI-](https://github.com/aiyangdie/CodeCraft-AI-) | AI 助手展示页，粒子背景与工具集，零框架零构建 | HTML · CSS · JS | [打开](https://codecraft.aikex.ink) |
-| [ziwei-chat](https://github.com/aiyangdie/ziwei-chat) | 紫微斗数排盘引擎，含真太阳时、夏令时与回归测试 | TS | — |
-| [ziwei-ai](https://github.com/aiyangdie/ziwei-ai) | 星言紫微 AI 助手，AI 不通时降级为本地速读 | TS · Cloudflare | [打开](https://aiyangdie.github.io/ziwei-ai/) |
-| [xiaozhi-kit](https://github.com/aiyangdie/xiaozhi-kit) | ESP32 小智板工具包：JSON CLI + Web 控制台 + Skill | Python | — |
+</details>
 
-### 游戏与互动娱乐
+<details>
+<summary><strong>微信生态、移动应用与管理系统</strong></summary>
 
-| 项目 | 说明 | 技术 | 在线 |
-|---|---|---|---|
-| [mc-aikex-ink](https://github.com/aiyangdie/mc-aikex-ink) | 开源体素沙盒：存档、联机房间、末地、管理面板 | Three.js · Node · ws | [进入](https://mc.aikex.ink) |
-| [cf-game](https://github.com/aiyangdie/cf-game) | 网页第一人称射击，波次敌人、三把武器、军械库 | Three.js | [开打](https://aiyangdie.github.io/cf-game/) |
-| [neon-kart](https://github.com/aiyangdie/neon-kart) | 霓虹卡丁车，网页版 + Windows 安装包，支持联机对战 | HTML · JS | [开跑](https://aiyangdie.github.io/neon-kart/) |
-| [wilderness-survival](https://github.com/aiyangdie/wilderness-survival) | 荒野生存，2D 稳定版与 3D 版并存 | JS · Canvas | [进入](https://aiyangdie.github.io/wilderness-survival/) |
-| [feiji](https://github.com/aiyangdie/feiji) | 太空战机，4 类敌机、程序化音效、动态难度 | Canvas | [开玩](https://feiji.aikex.ink) |
-| [retro-games-hub](https://github.com/aiyangdie/retro-games-hub) | 复古贪吃蛇，面向对象封装，移动端虚拟方向键 | Canvas | [开玩](https://games.aikex.ink) |
+| 项目 | 用途与入口 | 技术 |
+| --- | --- | --- |
+| [KnowledgeLinkerX](https://github.com/aiyangdie/KnowledgeLinkerX) | 用二维码集中展示微信小程序、QQ 小程序和公众号。[导航页](https://knowledge.aikex.ink) | HTML · CSS |
+| [douyin-app](https://github.com/aiyangdie/douyin-app) | 竖屏短视频应用，支持本地播放、视频上传和后台审核。 | Expo · React Native · SQLite |
+| [ai_toolkit](https://github.com/aiyangdie/ai_toolkit) | 在手机上做单位换算、记笔记、跟踪习惯和格式化 JSON。 | Flutter · Hive |
+| [student-course-system](https://github.com/aiyangdie/student-course-system) | 教务管理演示，涵盖排课、选课名额、退课与成绩管理。 | Spring Boot · Vue · MySQL |
+| [WexOpen](https://github.com/aiyangdie/WexOpen) | 带图形界面的 Windows 微信启动工具，可选择启动数量。 | Python |
+| [wechat-dual-open](https://github.com/aiyangdie/wechat-dual-open) | 轻量版 Windows 微信双开启动器。 | C · Win32 |
 
-### Windows 工具与 IT 运维
+</details>
 
-| 项目 | 说明 | 技术 | 在线 |
-|---|---|---|---|
-| [lan-share](https://github.com/aiyangdie/lan-share) | 局域网互传：Windows 客户端 + Android APK + iPhone PWA | Node · WebView | [试用](https://aiyangdie.github.io/lan-share/) |
-| [SysPulse](https://github.com/aiyangdie/SysPulse) | 终端硬件监控，6 大面板、0–100 综合评分 | Python · Rich | — |
-| [cursor-boost](https://github.com/aiyangdie/cursor-boost) | Cursor 故障诊断与一键修复，独立于编辑器运行 | Python · PowerShell | — |
-| [train-monitor](https://github.com/aiyangdie/train-monitor) | 训练实时监控，零依赖 Tkinter，GPU 指标与 checkpoint 扫描 | Python | — |
-| [Computer-Auto-Installation-Tools](https://github.com/aiyangdie/Computer-Auto-Installation-Tools) | 四合一装机工具：BAT 合并、WinGet、静默安装、下载管理 | Batch · Python | — |
-| [DropIt-Advanced-Profiles](https://github.com/aiyangdie/DropIt-Advanced-Profiles) | DropIt 分类规则集，100+ 条规则覆盖 15 大类文件 | INI · HTML | [下载](https://dropit.aikex.ink) |
-| [wifi-speed-test](https://github.com/aiyangdie/wifi-speed-test) | WiFi 名称、信号、IP 与网关，一键测延迟上下行 | Python · Tkinter | — |
-| [yourusername-pony-swf-player](https://github.com/aiyangdie/yourusername-pony-swf-player) | SWF 播放器，系统播放器失败时自动切 Ruffle | Python | — |
-| [honor-zone](https://github.com/aiyangdie/honor-zone) | 王者战力查询与战区排行榜演示，主备数据源自动切换 | Flask · MySQL · Redis | — |
+<details>
+<summary><strong>局域网互传、设备与开发工具</strong></summary>
 
-### 效率工具与展示页
+| 项目 | 用途与入口 | 技术 |
+| --- | --- | --- |
+| [lan-share](https://github.com/aiyangdie/lan-share) | 同一局域网下的设备发现与文件互传。[项目主页](https://aiyangdie.github.io/lan-share/) | Node.js · Electron · Android |
+| [internal-chat](https://github.com/aiyangdie/internal-chat) | 浏览器点对点聊天与分块文件传输。[打开聊天](https://chat.aikex.ink) | WebRTC · WebSocket |
+| [gj-adb-bridge](https://github.com/aiyangdie/gj-adb-bridge) | 在 Windows 本机连接网页工具与 Android 无线调试服务。 | C# · WebSocket |
+| [xiaozhi-kit](https://github.com/aiyangdie/xiaozhi-kit) | 用命令行或网页控制台查看 ESP32 设备、串口日志和配网状态。 | Python · FastAPI · React |
+| [cursor-boost](https://github.com/aiyangdie/cursor-boost) | 分析 Cursor 运行日志，定位配置、缓存和工作区问题。 | Python · PowerShell |
+| [SysPulse](https://github.com/aiyangdie/SysPulse) | 查看电脑硬件负载，测试 CPU、内存和磁盘性能。 | Python · Rich |
+| [train-monitor](https://github.com/aiyangdie/train-monitor) | 跟踪 GPU、训练进程、日志进度和模型检查点。 | Python · Tkinter |
+| [wifi-speed-test](https://github.com/aiyangdie/wifi-speed-test) | 查看 Wi-Fi 信息，测试网络延迟、上传和下载速度。 | Python · Tkinter |
+| [Computer-Auto-Installation-Tools](https://github.com/aiyangdie/Computer-Auto-Installation-Tools) | 合并批处理脚本，管理 WinGet 清单和软件批量安装。 | Batch · Python |
+| [DropIt-Advanced-Profiles](https://github.com/aiyangdie/DropIt-Advanced-Profiles) | 给 DropIt 配置按文件类型归档的规则。[规则下载页](https://dropit.aikex.ink) | INI |
+| [yourusername-pony-swf-player](https://github.com/aiyangdie/yourusername-pony-swf-player) | 在本地打开 SWF 文件，也可通过 Ruffle 播放。 | Python · Tkinter |
 
-| 项目 | 说明 | 技术 | 在线 |
-|---|---|---|---|
-| [QuickCompress](https://github.com/aiyangdie/QuickCompress) | 纯前端批量图片压缩，图片不上传服务器 | browser-image-compression | [使用](https://compress.aikex.ink) |
-| [ictupian](https://github.com/aiyangdie/ictupian) | 智能压缩，WebWorker 独立线程 + 压缩报告 | WebWorker | [使用](https://img.aikex.ink) |
-| [qrcode](https://github.com/aiyangdie/qrcode) | 纯前端二维码生成，纠错等级 H，可下载 PNG | QRCode.js | [使用](https://qr.aikex.ink) |
-| [Bookmark-Validator](https://github.com/aiyangdie/Bookmark-Validator) | 书签批量死链检测，可一键清理并导出 | DOMParser · Fetch | [使用](https://bookmark.aikex.ink) |
-| [Dynamic-Background-Navigator](https://github.com/aiyangdie/Dynamic-Background-Navigator) | 网址导航双版本：动态背景版与拟态版 | HTML · CSS | — |
-| [Zodiac-Showcase](https://github.com/aiyangdie/Zodiac-Showcase) | 十二星座互动展示页，四元素分类与三层动态背景 | HTML · CSS · JS | [打开](https://zodiac.aikex.ink) |
-| [PhonePriceVista](https://github.com/aiyangdie/PhonePriceVista) | 手机比价全栈应用，参数与价格筛选、爬虫同步 | React · TS · Express · MySQL | [打开](https://aiyangdie.github.io/PhonePriceVista/) |
-| [student-course-system](https://github.com/aiyangdie/student-course-system) | 选课管理系统，适合课程设计与毕业设计演示 | Spring Boot · Vue 2 | — |
+</details>
 
-### 局域网与 P2P 通信
+<details>
+<summary><strong>AI 应用与内容工具</strong></summary>
 
-| 项目 | 说明 | 技术 | 在线 |
-|---|---|---|---|
-| [internal-chat](https://github.com/aiyangdie/internal-chat) | 局域网 P2P 聊天与文件传输，数据点对点直连 | WebRTC · WebSocket | — |
-| [file-transfer-go](https://github.com/aiyangdie/file-transfer-go) | 端到端文件传输，多文件、屏幕共享、断点续传（Fork） | Next.js · Go · WebRTC | — |
+| 项目 | 用途与入口 | 技术 |
+| --- | --- | --- |
+| [-ContractAI](https://github.com/aiyangdie/-ContractAI) | 选择模板、填写合同要素，用 Gemini 生成多语言草稿并导出 Markdown。 | React · TypeScript |
+| [CodeCraft-AI-](https://github.com/aiyangdie/CodeCraft-AI-) | 介绍 AI 编程助手的静态页面，支持复制提示词。[展示页](https://codecraft.aikex.ink) | HTML · JavaScript |
+| [ziwei-ai](https://github.com/aiyangdie/ziwei-ai) | 基于 iztro 排盘，提供 AI 问答和本地解读。[演示](https://aiyangdie.github.io/ziwei-ai/) | React · Cloudflare Pages |
+| [ziwei-chat](https://github.com/aiyangdie/ziwei-chat) | 紫微排盘、格局识别、合盘与典籍检索。 | Next.js · TypeScript |
 
-### 移动端 App
+</details>
 
-| 项目 | 说明 | 技术 | 在线 |
-|---|---|---|---|
-| [douyin-app](https://github.com/aiyangdie/douyin-app) | 仿抖音短视频 App，离线优先、全本地素材，附内容后台 | Expo · React Native | — |
-| [ai_toolkit](https://github.com/aiyangdie/ai_toolkit) | 轻量工具箱 App，计算、换算、倒计时、密码、笔记等 | Flutter · Hive | — |
+<details>
+<summary><strong>浏览器工具与展示页</strong></summary>
 
-### 心理健康轻工具
+| 项目 | 用途与入口 | 技术 |
+| --- | --- | --- |
+| [QuickCompress](https://github.com/aiyangdie/QuickCompress) | 在浏览器里批量压缩图片，多个文件打包成 ZIP。[压缩图片](https://compress.aikex.ink) | JavaScript · JSZip |
+| [ictupian](https://github.com/aiyangdie/ictupian) | 与 QuickCompress 共用同一套前端实现的图片压缩站。[另一入口](https://img.aikex.ink) | JavaScript · Web Worker |
+| [qrcode](https://github.com/aiyangdie/qrcode) | 把网址生成二维码并下载为 PNG。[生成二维码](https://qr.aikex.ink) | QRCode.js |
+| [Bookmark-Validator](https://github.com/aiyangdie/Bookmark-Validator) | 读取浏览器导出的书签文件，逐条检查链接能否连接。[检查书签](https://bookmark.aikex.ink) | JavaScript · Fetch |
+| [Dynamic-Background-Navigator](https://github.com/aiyangdie/Dynamic-Background-Navigator) | 按类别展示常用网站的拟态风格导航页。[网址导航](https://nav.aikex.ink) | HTML · CSS |
+| [-Xin-Qing-Yi-Zhan](https://github.com/aiyangdie/-Xin-Qing-Yi-Zhan) | 心情驿站 React 版，可切换语句和主题。[打开](https://xinqing.aikex.ink) | React · Tailwind CSS |
+| [Mood-Station-H5-Version](https://github.com/aiyangdie/Mood-Station-H5-Version) | 心情驿站轻量网页版，记住上次选择的主题。[打开](https://mood.aikex.ink) | HTML · JavaScript |
+| [Zodiac-Showcase](https://github.com/aiyangdie/Zodiac-Showcase) | 按四种元素展示十二星座，带流星背景动画。[展示页](https://zodiac.aikex.ink) | HTML · CSS · JavaScript |
 
-| 项目 | 说明 | 技术 | 在线 |
-|---|---|---|---|
-| [-Xin-Qing-Yi-Zhan](https://github.com/aiyangdie/-Xin-Qing-Yi-Zhan) | 心情驿站 React 版，5 套主题、正能量语录、心情记录 | React · Tailwind | [打开](https://xinqing.aikex.ink) |
-| [Mood-Station-H5-Version](https://github.com/aiyangdie/Mood-Station-H5-Version) | 心情驿站 H5 版，纯静态零依赖，主题记忆持久化 | HTML · CSS · JS | [打开](https://mood.aikex.ink) |
+</details>
 
-### 学习与参考（Fork）
+<details>
+<summary><strong>游戏与互动体验</strong></summary>
 
-| 项目 | 说明 | 技术 |
-|---|---|---|
-| [minimind](https://github.com/aiyangdie/minimind) | 超小语言模型从零训练，覆盖预训练到 RLHF 全链路 | Python |
-| [minimind-v](https://github.com/aiyangdie/minimind-v) | MiniMind 的多模态视觉语言扩展 | Python |
-| [MiniMind-in-Depth](https://github.com/aiyangdie/MiniMind-in-Depth) | MiniMind 源码逐行精读笔记，12 篇教程 | Markdown |
-| [spec-kit](https://github.com/aiyangdie/spec-kit) | 规范驱动开发工具集，为 AI 编码 Agent 提供流程与模板 | Python |
-| [tubatoolsPlugin](https://github.com/aiyangdie/tubatoolsPlugin) | 图吧工具箱社区插件库，含插件审核与病毒扫描 | Python · YARA |
+| 项目 | 用途与入口 | 技术 |
+| --- | --- | --- |
+| [mc-aikex-ink](https://github.com/aiyangdie/mc-aikex-ink) | 支持多人房间和世界存档的浏览器体素沙盒。[联机入口](https://mc.aikex.ink) · [Pages](https://aiyangdie.github.io/mc-aikex-ink/) | Three.js · Node.js |
+| [neon-kart](https://github.com/aiyangdie/neon-kart) | 俯视角竞速游戏，支持双人联机与 Windows 桌面版。[开跑](https://aiyangdie.github.io/neon-kart/) | JavaScript · PeerJS · Electron |
+| [wilderness-survival](https://github.com/aiyangdie/wilderness-survival) | 荒野生存，分别维护 2D 经典版和第三人称 3D 版。[选择版本](https://aiyangdie.github.io/wilderness-survival/) | Canvas · Three.js |
+| [cf-game](https://github.com/aiyangdie/cf-game) | 浏览器第一人称游戏，包含波次挑战、自制音效和成长存档。[试玩](https://aiyangdie.github.io/cf-game/) | Three.js · Web Audio |
+| [wechat-whack-a-mole](https://github.com/aiyangdie/wechat-whack-a-mole) | 微信打地鼠小游戏，随机出现、点击计分、本地保存最高分。[项目页](https://mole.aikex.ink) | 原生微信小程序 |
+| [feiji](https://github.com/aiyangdie/feiji) | 太空街机游戏，随得分改变难度。[试玩](https://feiji.aikex.ink) | Canvas |
+| [retro-games-hub](https://github.com/aiyangdie/retro-games-hub) | 支持键盘与触屏操作的复古贪吃蛇。[游戏厅](https://games.aikex.ink) | Canvas |
+| [honor-zone](https://github.com/aiyangdie/honor-zone) | 使用第三方数据对比四个平台的英雄战力，另有本地排行榜演示。 | Flask · MySQL · Redis |
 
-### 占位仓库
+</details>
 
-| 项目 | 说明 |
-|---|---|
-| [env-installer](https://github.com/aiyangdie/env-installer) | 环境安装器概念位，同类能力已由 Computer-Auto-Installation-Tools 落地 |
-| [NovaBrowser](https://github.com/aiyangdie/NovaBrowser) | 隐私浏览器概念位，暂无实现 |
-| [aiyangtongxue](https://github.com/aiyangdie/aiyangtongxue) | 旧账号名留下的 Profile 位 |
+<details>
+<summary><strong>Fork 与学习参考</strong></summary>
 
-> 另有 25 个私有仓库在维护，涉及商户工单台、投诉排查、合规知识库、ERP 与量化等方向，不对外公开；另有 7 个早期版本已归档，不再迭代。
+以下仓库均为 Fork，原项目和作者信息见各仓库的上游链接。
 
----
+| 项目 | 用途 | 技术 |
+| --- | --- | --- |
+| [MakeMyClip](https://github.com/aiyangdie/MakeMyClip) | 商品主图视频制作工具，包含片段分析、解说词生成与剪辑导出。 | Python |
+| [file-transfer-go](https://github.com/aiyangdie/file-transfer-go) | 用取件码连接两端，支持文件传输与屏幕共享。 | Go · Next.js · WebRTC |
+| [minimind](https://github.com/aiyangdie/minimind) | 小型语言模型的预训练、指令微调、LoRA 和偏好优化。 | Python · PyTorch |
+| [minimind-v](https://github.com/aiyangdie/minimind-v) | 在语言模型上加入视觉编码和投影层，训练图文对话模型。 | Python · PyTorch |
+| [MiniMind-in-Depth](https://github.com/aiyangdie/MiniMind-in-Depth) | 从分词器到模型蒸馏的 MiniMind 中文源码教程。 | Markdown |
+| [spec-kit](https://github.com/aiyangdie/spec-kit) | 为 AI 编程工具提供项目规范、模板和工作流。 | Python |
+| [tubatoolsPlugin](https://github.com/aiyangdie/tubatoolsPlugin) | 图吧工具箱社区插件、元数据检查与硬件报告。 | Python |
 
-## 在线体验
+</details>
 
-不用装环境，点开就能用：
+<details>
+<summary><strong>筹备项目与旧主页</strong></summary>
 
-| 站点 | 项目 |
-|---|---|
-| [appeal.aikex.ink](https://appeal.aikex.ink) | 微信商户号申诉助手（主线产品线上入口） |
-| [mole.aikex.ink](https://mole.aikex.ink) | 微信打地鼠 |
-| [knowledge.aikex.ink](https://knowledge.aikex.ink) | 小程序导航页 |
-| [compress.aikex.ink](https://compress.aikex.ink) | 批量图片压缩 |
-| [img.aikex.ink](https://img.aikex.ink) | 智能图片压缩 |
-| [qr.aikex.ink](https://qr.aikex.ink) | 二维码生成 |
-| [bookmark.aikex.ink](https://bookmark.aikex.ink) | 书签死链检测 |
-| [zodiac.aikex.ink](https://zodiac.aikex.ink) | 星座展示 |
-| [mood.aikex.ink](https://mood.aikex.ink) | 心情驿站 H5 |
-| [xinqing.aikex.ink](https://xinqing.aikex.ink) | 心情驿站 React |
-| [codecraft.aikex.ink](https://codecraft.aikex.ink) | AI 助手展示页 |
-| [dropit.aikex.ink](https://dropit.aikex.ink) | DropIt 规则包下载 |
-| [mc.aikex.ink](https://mc.aikex.ink) | 体素沙盒 |
-| [feiji.aikex.ink](https://feiji.aikex.ink) | 太空战机 |
-| [games.aikex.ink](https://games.aikex.ink) | 复古游戏合集 |
-| [chat.aikex.ink](https://chat.aikex.ink) | 局域网文字 / 文件互传 |
-| [nav.aikex.ink](https://nav.aikex.ink) | 自适应拟态网址导航目录 |
-| [phone.aikex.ink](https://phone.aikex.ink) | 手机比价 |
+| 项目 | 用途 | 状态 |
+| --- | --- | --- |
+| [env-installer](https://github.com/aiyangdie/env-installer) | 跨平台开发环境安装器的设计计划。 | 仅项目说明 |
+| [NovaBrowser](https://github.com/aiyangdie/NovaBrowser) | 浏览器隐私设置与权限管理的设计构想。 | 仅项目说明 |
+| [aiyangtongxue](https://github.com/aiyangdie/aiyangtongxue) | 保留旧用户名的个人主页说明。 | 仅项目说明 |
 
-另有 6 个托管在 GitHub Pages：[cf-game](https://aiyangdie.github.io/cf-game/)、[neon-kart](https://aiyangdie.github.io/neon-kart/)、[wilderness-survival](https://aiyangdie.github.io/wilderness-survival/)、[lan-share](https://aiyangdie.github.io/lan-share/)、[ziwei-ai](https://aiyangdie.github.io/ziwei-ai/)、[mc-aikex-ink](https://aiyangdie.github.io/mc-aikex-ink/)。
+</details>
 
----
+<details>
+<summary><strong>我的开发经历</strong></summary>
 
-## 技术栈
+- **2025 年春季**　从微信打地鼠、贪吃蛇和图片压缩工具起步，随后做了手机报价页和装机工具。
+- **2025 年下半年**　通过 MiniMind 学习模型训练与微调，尝试用 Gemini 生成多语言合同草稿。
+- **2026 年 2 月起**　开始做商户申诉助手，把对话里的交易信息和凭证整理成清单。后来陆续做了短信验证工具包、独立商城和储物柜会员服务。
+- **业余时间**　用 LanShare 解决手机和电脑互传文件的问题，也在尝试用 Three.js 做多人联机游戏。
 
-**前端** React · Vue · TypeScript · Next.js · Tailwind ｜ **后端** Node.js · Python · PHP · Go ｜ **移动端** Expo + React Native · Flutter ｜ **图形** Three.js · Canvas · WebRTC ｜ **数据** MySQL · Redis · SQLite ｜ **部署** GitHub Pages · Actions · Docker · Nginx
+</details>
 
 ---
 
-## 说明
-
-- 标 **Fork** 的项目来自上游，内容与文档归原作者，我只做本地化与链接维护。
-- 部分仓库 README 声明 MIT，但仓库内暂无 LICENSE 文件，二次使用前请先确认授权。
-- `WeFlow` 仓库因 GitHub 侧访问受限（HTTP 451）已无法打开，此处不再列出。
-- 三个占位仓库只有说明页，没有代码实现。
-
----
-
-<p align="center">
-<a href="mailto:aike1015@qq.com">aike1015@qq.com</a> ·
-<a href="https://github.com/aiyangdie?tab=repositories">全部仓库</a>
-</p>
+[联系我](mailto:aike1015@qq.com) · [查看全部仓库](https://github.com/aiyangdie?tab=repositories) · [回到代表项目](#代表项目)
