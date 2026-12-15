@@ -8,33 +8,56 @@
 
 ## 代表项目
 
-### [商户申诉助手](https://github.com/aiyangdie/merchant-appeal) · 收到平台通知，先核对材料
+<table>
+<tr>
+<td width="38%" valign="middle"><a href="https://github.com/aiyangdie/merchant-appeal"><img src="assets/profile-appeal.jpg" alt="商户申诉助手 · 整理对话、票据和待补材料" width="100%"></a></td>
+<td width="62%" valign="middle">
+<h3><a href="https://github.com/aiyangdie/merchant-appeal">商户申诉助手</a></h3>
+<p><strong>收到平台通知，先核对材料。</strong> 助手结合 AI 和规则，从对话中提取行业、违规类型和交易信息，列出已有凭证与待补材料，生成申诉说明草稿。</p>
+<a href="https://appeal.aikex.ink">在线试用</a> · <a href="https://github.com/aiyangdie/merchant-appeal/blob/main/server/knowledgeBase.js">材料清单生成逻辑</a>
+</td>
+</tr>
+<tr>
+<td width="38%" valign="middle"><a href="https://github.com/aiyangdie/independent-mall"><img src="assets/profile-checkout.jpg" alt="独立商城 · 核对商品订单与微信支付回执" width="100%"></a></td>
+<td width="62%" valign="middle">
+<h3><a href="https://github.com/aiyangdie/independent-mall">独立商城</a></h3>
+<p><strong>防止重复下单，核对微信支付结果。</strong> 顾客重复提交时，系统会识别已有订单。支付通知迟迟没到时，可主动向微信查单。社区版默认模拟支付，接入微信扫码支付需配置商户参数。</p>
+<a href="https://github.com/aiyangdie/independent-mall/blob/main/src/Checkout/Checkout.php">下单逻辑</a> · <a href="https://github.com/aiyangdie/independent-mall/blob/main/src/Payment/WechatPaymentGateway.php">微信支付实现</a>
+</td>
+</tr>
+<tr>
+<td width="38%" valign="middle"><a href="https://github.com/aiyangdie/locker-service-portal"><img src="assets/profile-locker.jpg" alt="储物柜会员服务 · 按原收款记录退款" width="100%"></a></td>
+<td width="62%" valign="middle">
+<h3><a href="https://github.com/aiyangdie/locker-service-portal">储物柜会员服务</a></h3>
+<p><strong>一次退款，可能对应多笔收款。</strong> 会员通过 H5 或微信小程序申请退款。审核通过后，后台按原收款记录逐笔退款。驳回时，系统恢复会员余额和每笔收款的可退额度。</p>
+<a href="https://github.com/aiyangdie/locker-service-portal/blob/main/backend/src/main/java/cn/locker/WechatRefunds.java">退款处理</a> · <a href="https://github.com/aiyangdie/locker-service-portal/blob/main/backend/src/test/java/cn/locker/PaymentFlowTest.java">支付与退款测试</a>
+</td>
+</tr>
+</table>
 
-商户用自己的话描述遇到的问题。助手结合 AI 和规则，从对话中提取行业、违规类型和交易信息，逐项列出已有凭证与待补材料，再生成申诉说明草稿。
-
-[在线试用](https://appeal.aikex.ink) · [查看材料清单的生成逻辑](https://github.com/aiyangdie/merchant-appeal/blob/main/server/knowledgeBase.js)
-
-> 我提供材料整理、规则梳理和技术支持。申诉由商户核实后自行提交，审核结果由平台决定。
-
-### [独立商城](https://github.com/aiyangdie/independent-mall) · 防止重复下单，核对微信支付结果
-
-顾客重复提交同一笔订单时，系统会识别已有订单。支付通知迟迟没到时，系统可以主动向微信查单，核对实付金额与订单金额。社区版默认使用模拟支付，接入微信扫码支付需配置商户参数。
-
-[下单逻辑](https://github.com/aiyangdie/independent-mall/blob/main/src/Checkout/Checkout.php) · [微信支付实现](https://github.com/aiyangdie/independent-mall/blob/main/src/Payment/WechatPaymentGateway.php)
-
-### [储物柜会员服务](https://github.com/aiyangdie/locker-service-portal) · 一次退款，可能对应多笔收款
-
-会员通过 H5 或微信小程序申请退款。审核通过后，后台按原收款记录逐笔退款。申请被驳回时，系统恢复会员余额和每笔收款的可退额度。测试用例覆盖重复通知、退款重试和跨商户拆分。
-
-[退款处理](https://github.com/aiyangdie/locker-service-portal/blob/main/backend/src/main/java/cn/locker/WechatRefunds.java) · [支付与退款测试](https://github.com/aiyangdie/locker-service-portal/blob/main/backend/src/test/java/cn/locker/PaymentFlowTest.java)
+> 申诉助手提供材料整理和规则梳理。申诉由商户核实后自行提交，审核结果由平台决定。
 
 ### 其他代表作
 
-| 项目 | 用途 |
-| --- | --- |
-| [短信验证工具包](https://github.com/aiyangdie/sms-verify-kit) | 给登录、注册和手机号绑定接入阿里云号码认证，提供 PHP、Node.js、Python、Go 客户端和 HTTP 网关。 |
-| [LanShare](https://github.com/aiyangdie/lan-share) | 手机和电脑连上同一局域网就能互传文件。提供网页、Windows 和 Android 版本。[项目主页](https://aiyangdie.github.io/lan-share/) |
-| [像素方块世界](https://github.com/aiyangdie/mc-aikex-ink) | 用 Three.js 渲染体素世界，通过 WebSocket 同步房间、玩家和方块变化。[进入游戏](https://mc.aikex.ink) |
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/aiyangdie/sms-verify-kit"><img src="assets/profile-sms.jpg" alt="短信验证工具包 · 手机验证消息与安全锁" width="100%"></a>
+<p><strong><a href="https://github.com/aiyangdie/sms-verify-kit">短信验证工具包</a></strong></p>
+接入阿里云号码认证，支持登录、注册和手机绑定。提供四种语言的 SDK 和 HTTP 网关。
+</td>
+<td width="34%" valign="top">
+<a href="https://github.com/aiyangdie/lan-share"><img src="assets/profile-lan.jpg" alt="LanShare · 手机与电脑双向传输文件" width="100%"></a>
+<p><strong><a href="https://github.com/aiyangdie/lan-share">LanShare</a></strong></p>
+手机与电脑在同一局域网互传文件，支持网页、Windows 和 Android。<a href="https://aiyangdie.github.io/lan-share/">项目主页</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/aiyangdie/mc-aikex-ink"><img src="assets/profile-voxel.jpg" alt="像素方块世界 · 方块小岛与瀑布" width="100%"></a>
+<p><strong><a href="https://github.com/aiyangdie/mc-aikex-ink">像素方块世界</a></strong></p>
+用 Three.js 渲染体素世界，通过 WebSocket 同步玩家和方块变化。<a href="https://mc.aikex.ink">进入游戏</a>
+</td>
+</tr>
+</table>
 
 ## 怎么合作
 
@@ -51,6 +74,8 @@
 <details>
 <summary><strong>商户服务、支付与电商</strong></summary>
 
+![商户服务与电商 · 从收银、打包到手机查价](assets/profile-commerce.jpg)
+
 | 项目 | 用途与入口 | 技术 |
 | --- | --- | --- |
 | [merchant-appeal](https://github.com/aiyangdie/merchant-appeal) | 从商户对话提取申诉信息，生成材料清单和说明草稿。[试用助手](https://appeal.aikex.ink) | React · Node.js |
@@ -63,6 +88,8 @@
 
 <details>
 <summary><strong>微信生态、移动应用与管理系统</strong></summary>
+
+![微信生态与移动应用 · 视频、消息和日程管理](assets/profile-mobile.jpg)
 
 | 项目 | 用途与入口 | 技术 |
 | --- | --- | --- |
@@ -77,6 +104,8 @@
 
 <details>
 <summary><strong>局域网互传、设备与开发工具</strong></summary>
+
+![开发工作台 · 电脑、开发板和无线设备](assets/profile-devices.jpg)
 
 | 项目 | 用途与入口 | 技术 |
 | --- | --- | --- |
@@ -97,6 +126,8 @@
 <details>
 <summary><strong>AI 应用与内容工具</strong></summary>
 
+![AI 与内容工具 · 文档、模型与知识整理](assets/profile-ai.jpg)
+
 | 项目 | 用途与入口 | 技术 |
 | --- | --- | --- |
 | [-ContractAI](https://github.com/aiyangdie/-ContractAI) | 选择模板、填写合同要素，用 Gemini 生成多语言草稿并导出 Markdown。 | React · TypeScript |
@@ -108,6 +139,8 @@
 
 <details>
 <summary><strong>浏览器工具与展示页</strong></summary>
+
+![浏览器工具 · 图片压缩、书签和网页处理](assets/profile-browser.jpg)
 
 | 项目 | 用途与入口 | 技术 |
 | --- | --- | --- |
@@ -125,6 +158,8 @@
 <details>
 <summary><strong>游戏与互动体验</strong></summary>
 
+![游戏与互动体验 · 卡丁车、赛道与手柄](assets/profile-games.jpg)
+
 | 项目 | 用途与入口 | 技术 |
 | --- | --- | --- |
 | [mc-aikex-ink](https://github.com/aiyangdie/mc-aikex-ink) | 支持多人房间和世界存档的浏览器体素沙盒。[联机入口](https://mc.aikex.ink) · [Pages](https://aiyangdie.github.io/mc-aikex-ink/) | Three.js · Node.js |
@@ -140,6 +175,8 @@
 
 <details>
 <summary><strong>Fork 与学习参考</strong></summary>
+
+![Fork 与学习参考 · 从笔记到代码分支](assets/profile-forks.jpg)
 
 以下仓库均为 Fork，原项目和作者信息见各仓库的上游链接。
 
@@ -157,6 +194,8 @@
 
 <details>
 <summary><strong>筹备项目与旧主页</strong></summary>
+
+![筹备项目与旧主页 · 浏览器原型与设计草图](assets/profile-concepts.jpg)
 
 | 项目 | 用途 | 状态 |
 | --- | --- | --- |
